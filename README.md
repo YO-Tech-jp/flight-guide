@@ -21,4 +21,5 @@
 ## 💻 使用技術
 * HTML5
 * CSS3（CSS Variables / CSS Grid / レスポンシブ対応）
+* JavaScript（Canvas API を用いた動的ファビコン生成・ファイル分離構成）
 * GitHub Pages（ホスティング）
