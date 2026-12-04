@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>パナソニック ラムダッシュ 5枚刃 比較メモ</title>
+  <style>
+    :root {
+      --primary: #005bab;
+      --border: #d0d7de;
+      --bg-sub: #f6f8fa;
+      --text: #1f2328;
+      --price: #b12704;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      margin: 0;
+      padding: 20px 16px 40px;
+      color: var(--text);
+      background-color: #ffffff;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.35rem;
+      margin: 0 0 8px;
+      border-left: 5px solid var(--primary);
+      padding-left: 12px;
+    }
+    .lead {
+      font-size: 0.9rem;
+      color: #57606a;
+      margin-bottom: 20px;
+    }
+
+    /* バッジ共通 */
+    .badge {
+      display: inline-block;
+      padding: 3px 8px;
+      font-size: 0.75rem;
+      font-weight: bold;
+      border-radius: 4px;
+      margin-bottom: 4px;
+    }
+    .badge-best { background-color: #e6f4ea; color: #137333; }
+    .badge-store { background-color: #e8f0fe; color: #1967d2; }
+    .badge-old { background-color: #f1f3f4; color: #5f6368; }
+
+    .price {
+      font-weight: bold;
+      color: var(--price);
+      font-size: 1.15rem;
+    }
+
+    /* PC用テーブル表示 */
+    .pc-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.93rem;
+    }
+    .pc-table th, .pc-table td {
+      border: 1px solid var(--border);
+      padding: 12px 14px;
+      vertical-align: top;
+      text-align: left;
+    }
+    .pc-table thead th {
+      background-color: var(--bg-sub);
+      text-align: center;
+      width: 28%;
+    }
+    .pc-table thead th:first-child {
+      width: 16%;
+    }
+    .pc-table tbody th {
+      background-color: var(--bg-sub);
+      font-weight: 600;
+    }
+    .item-img-wrap {
+      text-align: center;
+      background-color: #fff;
+    }
+    .item-img {
+      width: 140px;
+      height: 140px;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto;
+    }
+
+    /* スマホ用カード表示（デフォルト非表示） */
+    .sp-cards {
+      display: none;
+    }
+    .card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      border-bottom: 1px solid #eaeef2;
+      padding-bottom: 12px;
+      margin-bottom: 12px;
+    }
+    .card-header img {
+      width: 95px;
+      height: 95px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+    .card-title {
+      font-size: 1.08rem;
+      font-weight: bold;
+      margin: 2px 0 4px;
+    }
+    .card-sub {
+      font-size: 0.8rem;
+      color: #57606a;
+    }
+    .card-row {
+      margin-bottom: 8px;
+      font-size: 0.9rem;
+    }
+    .card-label {
+      font-weight: bold;
+      color: #57606a;
+      display: block;
+      font-size: 0.8rem;
+    }
+
+    .note {
+      margin-top: 16px;
+      padding: 12px 14px;
+      background-color: var(--bg-sub);
+      border-radius: 8px;
+      font-size: 0.85rem;
+      color: #57606a;
+    }
+
+    /* 画面幅768px以下でスマホカード表示に切替 */
+    @media (max-width: 768px) {
+      .pc-table { display: none; }
+      .sp-cards { display: block; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>パナソニック ラムダッシュ 5枚刃 比較メモ</h1>
+    <p class="lead">Amazon候補 3モデル比較（防水IPX7・お風呂剃り対応）</p>
+
+    <!-- PC用テーブル -->
+    <table class="pc-table">
+      <thead>
+        <tr>
+          <th>比較項目</th>
+          <th>
+            <span class="badge badge-best">本命・Amazon限定</span><br>
+            ES-NLV5X-K
+          </th>
+          <th>
+            <span class="badge badge-store">店舗確認・一般流通</span><br>
+            ES-LVFX-K
+          </th>
+          <th>
+            <span class="badge badge-old">旧世代モデル</span><br>
+            ES-NLV68-K
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th>画像</th>
+          <td class="item-img-wrap"><img src="es-nlv5x-k.jpg" alt="ES-NLV5X-K" class="item-img"></td>
+          <td class="item-img-wrap"><img src="es-lvfx-k.jpg" alt="ES-LVFX-K" class="item-img"></td>
+          <td class="item-img-wrap"><img src="es-nlv68-k.jpg" alt="ES-NLV68-K" class="item-img"></td>
+        </tr>
+        <tr>
+          <th>Amazon価格</th>
+          <td><span class="price">18,990円</span></td>
+          <td><span class="price">18,480円</span></td>
+          <td><span class="price">23,480円</span></td>
+        </tr>
+        <tr>
+          <th>ヘッド・AI性能</th>
+          <td>
+            ・<strong>密着5Dヘッド</strong><br>
+            ・<strong>ラムダッシュAI＋</strong>
+          </td>
+          <td>
+            ・<strong>密着5Dヘッド</strong><br>
+            ・<strong>ラムダッシュAI＋</strong>
+          </td>
+          <td>
+            ・3Dアクティブサスペンション<br>
+            ・ヒゲセンサー（旧世代）
+          </td>
+        </tr>
+        <tr>
+          <th>付属品</th>
+          <td>
+            ・<strong>起毛ポーチ（Amazon限定）</strong><br>
+            ・ACアダプター<br>
+            ・専用オイル / 掃除用ブラシ
+          </td>
+          <td>
+            ・簡易ポーチ（布製）<br>
+            ・ACアダプター<br>
+            ・専用オイル / 掃除用ブラシ
+          </td>
+          <td>
+            ・簡易ポーチ（布製）<br>
+            ・ACアダプター<br>
+            ・専用オイル / 掃除用ブラシ
+          </td>
+        </tr>
+        <tr>
+          <th>電源・充電</th>
+          <td>充電式（急速1時間充電）<br><small>ACアダプター / AC100〜240V</small></td>
+          <td>充電式（急速1時間充電）<br><small>ACアダプター / AC100〜240V</small></td>
+          <td>充電式（急速1時間充電）<br><small>ACアダプター / AC100〜240V</small></td>
+        </tr>
+        <tr>
+          <th>本体寸法・質量</th>
+          <td>高さ16.7 × 幅7.2 × 奥行5.9 cm<br>約200g（キャップ除く）</td>
+          <td>高さ16.7 × 幅7.2 × 奥行5.9 cm<br>約200g（キャップ除く）</td>
+          <td>高さ16.7 × 幅7.2 × 奥行5.9 cm<br>約200g（キャップ除く）</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- スマホ用カード表示 -->
+    <div class="sp-cards">
+      <div class="card">
+        <div class="card-header">
+          <img src="es-nlv5x-k.jpg" alt="ES-NLV5X-K">
+          <div>
+            <span class="badge badge-best">本命・Amazon限定</span>
+            <div class="card-title">ES-NLV5X-K</div>
+            <div class="price">18,990円</div>
+          </div>
+        </div>
+        <div class="card-row"><span class="card-label">ヘッド・AI性能</span>密着5Dヘッド ／ ラムダッシュAI＋</div>
+        <div class="card-row"><span class="card-label">付属品</span><strong>起毛ポーチ（Amazon限定）</strong>、ACアダプター、専用オイル、掃除用ブラシ</div>
+        <div class="card-row"><span class="card-label">電源・充電</span>充電式（急速1時間充電・AC100〜240V）※洗浄機なし</div>
+        <div class="card-row"><span class="card-label">寸法・質量</span>高さ16.7 × 幅7.2 × 奥行5.9 cm ／ 約200g</div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <img src="es-lvfx-k.jpg" alt="ES-LVFX-K">
+          <div>
+            <span class="badge badge-store">店舗確認・一般流通</span>
+            <div class="card-title">ES-LVFX-K</div>
+            <div class="price">18,480円</div>
+          </div>
+        </div>
+        <div class="card-row"><span class="card-label">ヘッド・AI性能</span>密着5Dヘッド ／ ラムダッシュAI＋（ES-NLV5X-Kと同等）</div>
+        <div class="card-row"><span class="card-label">付属品</span>簡易ポーチ（布製）、ACアダプター、専用オイル、掃除用ブラシ</div>
+        <div class="card-row"><span class="card-label">電源・充電</span>充電式（急速1時間充電・AC100〜240V）※洗浄機なし</div>
+        <div class="card-row"><span class="card-label">寸法・質量</span>高さ16.7 × 幅7.2 × 奥行5.9 cm ／ 約200g</div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <img src="es-nlv68-k.jpg" alt="ES-NLV68-K">
+          <div>
+            <span class="badge badge-old">旧世代モデル</span>
+            <div class="card-title">ES-NLV68-K</div>
+            <div class="price">23,480円</div>
+          </div>
+        </div>
+        <div class="card-row"><span class="card-label">ヘッド・AI性能</span>3Dアクティブサスペンション ／ ヒゲセンサー（旧世代）</div>
+        <div class="card-row"><span class="card-label">付属品</span>簡易ポーチ（布製）、ACアダプター、専用オイル、掃除用ブラシ</div>
+        <div class="card-row"><span class="card-label">電源・充電</span>充電式（急速1時間充電・AC100〜240V）※洗浄機なし</div>
+        <div class="card-row"><span class="card-label">寸法・質量</span>高さ16.7 × 幅7.2 × 奥行5.9 cm ／ 約200g</div>
+      </div>
+    </div>
+
+    <div class="note">
+      <strong>選び方の結論：</strong><strong>ES-NLV5X-K</strong> と <strong>ES-LVFX-K</strong> は本体性能が全く同じ姉妹機（違いは付属ポーチのみ）。リアル店舗で実機（ES-LVFX-K）の握り心地を確認し、ポイント還元込みで安い方を選べば間違いありません。
+    </div>
+  </div>
+</body>
+</html>
