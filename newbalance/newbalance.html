@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ニューバランス ブラック 4E 比較メモ</title>
+  <style>
+    :root {
+      --primary: #cf0a2c;
+      --border: #d0d7de;
+      --bg-sub: #f6f8fa;
+      --text: #1f2328;
+      --price: #b12704;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      margin: 0;
+      padding: 20px 16px 40px;
+      color: var(--text);
+      background-color: #ffffff;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.35rem;
+      margin: 0 0 8px;
+      border-left: 5px solid var(--primary);
+      padding-left: 12px;
+    }
+    .lead {
+      font-size: 0.9rem;
+      color: #57606a;
+      margin-bottom: 20px;
+    }
+
+    /* バッジ共通 */
+    .badge {
+      display: inline-block;
+      padding: 3px 8px;
+      font-size: 0.75rem;
+      font-weight: bold;
+      border-radius: 4px;
+      margin-bottom: 4px;
+    }
+    .badge-best { background-color: #e6f4ea; color: #137333; }
+    .badge-rain { background-color: #e8f0fe; color: #1967d2; }
+    .badge-active { background-color: #fef7e0; color: #b06000; }
+    .badge-new { background-color: #f1f3f4; color: #5f6368; }
+
+    .price {
+      font-weight: bold;
+      color: var(--price);
+      font-size: 1.15rem;
+    }
+    .warn {
+      color: var(--price);
+      font-weight: bold;
+      font-size: 0.88rem;
+    }
+
+    /* PC用テーブル表示 */
+    .pc-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+    .pc-table th, .pc-table td {
+      border: 1px solid var(--border);
+      padding: 12px 14px;
+      vertical-align: top;
+      text-align: left;
+    }
+    .pc-table thead th {
+      background-color: var(--bg-sub);
+      text-align: center;
+      width: 21.5%;
+    }
+    .pc-table thead th:first-child {
+      width: 14%;
+    }
+    .pc-table tbody th {
+      background-color: var(--bg-sub);
+      font-weight: 600;
+    }
+    .shoe-img-wrap {
+      text-align: center;
+      background-color: #fff;
+    }
+    .shoe-img {
+      width: 150px;
+      height: 110px;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto;
+    }
+
+    /* スマホ用カード表示（デフォルト非表示） */
+    .sp-cards {
+      display: none;
+    }
+    .card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      border-bottom: 1px solid #eaeef2;
+      padding-bottom: 12px;
+      margin-bottom: 12px;
+    }
+    .card-header img {
+      width: 105px;
+      height: 80px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+    .card-title {
+      font-size: 1.05rem;
+      font-weight: bold;
+      margin: 2px 0 4px;
+    }
+    .card-row {
+      margin-bottom: 8px;
+      font-size: 0.9rem;
+    }
+    .card-label {
+      font-weight: bold;
+      color: #57606a;
+      display: block;
+      font-size: 0.8rem;
+    }
+
+    .note {
+      margin-top: 16px;
+      padding: 12px 14px;
+      background-color: var(--bg-sub);
+      border-radius: 8px;
+      font-size: 0.85rem;
+      color: #57606a;
+    }
+
+    /* 画面幅768px以下（スマホ・タブレット縦）でカード表示に切替 */
+    @media (max-width: 768px) {
+      .pc-table { display: none; }
+      .sp-cards { display: block; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>ニューバランス ブラック 4E 比較メモ</h1>
+    <p class="lead">Amazon候補 4モデル比較（すべてブラック・幅広4E）</p>
+
+    <!-- PC用テーブル -->
+    <table class="pc-table">
+      <thead>
+        <tr>
+          <th>項目</th>
+          <th><span class="badge badge-best">コスパ最有力</span><br>MW880 v6</th>
+          <th><span class="badge badge-rain">全天候・防水</span><br>MW880G GORE-TEX</th>
+          <th><span class="badge badge-active">悪路・軽運動</span><br>DynaSoft Nitrel v6</th>
+          <th><span class="badge badge-new">最新（割高）</span><br>Walking Fresh Foam 880 v7</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th>画像</th>
+          <td class="shoe-img-wrap"><img src="mw880v6.jpg" alt="MW880 v6" class="shoe-img"></td>
+          <td class="shoe-img-wrap"><img src="mw880g.jpg" alt="MW880G GORE-TEX" class="shoe-img"></td>
+          <td class="shoe-img-wrap"><img src="nitrel-v6.jpg" alt="DynaSoft Nitrel v6" class="shoe-img"></td>
+          <td class="shoe-img-wrap"><img src="880v7.jpg" alt="880 v7" class="shoe-img"></td>
+        </tr>
+        <tr>
+          <th>Amazon価格</th>
+          <td><span class="price">9,248円</span></td>
+          <td><span class="price">12,320円</span></td>
+          <td><span class="price">10,294円</span></td>
+          <td><span class="price">17,433円</span><br><small>※定価約1.4万円より割高</small></td>
+        </tr>
+        <tr>
+          <th>サイズ・幅</th>
+          <td>25.5cm / 4E</td>
+          <td><span class="warn">25.0cm / 4E（要確認）</span></td>
+          <td>25.5cm / 4E</td>
+          <td>25.5cm / 4E</td>
+        </tr>
+        <tr>
+          <th>ジャンル</th>
+          <td>ウォーキング<br><small>（街歩き・普段履き）</small></td>
+          <td>防水ウォーキング<br><small>（雨の日・通勤・旅行）</small></td>
+          <td>トレイルランニング<br><small>（砂利道・キャンプ・軽運動）</small></td>
+          <td>ウォーキング<br><small>（v6の後継・現行）</small></td>
+        </tr>
+        <tr>
+          <th>特徴・強み</th>
+          <td>
+            ・高いクッション性と安定感<br>
+            ・スエード調×メッシュで私服に合う<br>
+            ・1万円切りでコスパ抜群
+          </td>
+          <td>
+            ・GORE-TEX搭載で雨に強い<br>
+            ・通常1.5〜1.9万円台が多く割安
+          </td>
+          <td>
+            ・凹凸の強い靴底で滑りにくい<br>
+            ・軽量で反発力があり歩きやすい
+          </td>
+          <td>
+            ・v6より新しい設計でフィット感改良<br>
+            ・シンプルな新デザイン
+          </td>
+        </tr>
+        <tr>
+          <th>注意点</th>
+          <td>・防水ではない（強い雨は浸みる）</td>
+          <td>・<strong>25.0cm</strong>でワンサイズ小さい<br>・防水膜の分、甲がややタイト</td>
+          <td>・見た目がスポーティー<br>・防水ではない</td>
+          <td>・価格がv6の約2倍近くコスパ悪</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- スマホ用カード表示 -->
+    <div class="sp-cards">
+      <div class="card">
+        <div class="card-header">
+          <img src="mw880v6.jpg" alt="MW880 v6">
+          <div>
+            <span class="badge badge-best">コスパ最有力</span>
+            <div class="card-title">MW880 v6</div>
+            <div class="price">9,248円</div>
+          </div>
+        </div>
+        <div class="card-row"><span class="card-label">サイズ・ジャンル</span>25.5cm / 4E ｜ ウォーキング（普段履き）</div>
+        <div class="card-row"><span class="card-label">強み</span>高いクッション性と安定感。スエード調×メッシュで私服に合わせやすく1万円切り。</div>
+        <div class="card-row"><span class="card-label">注意点</span>防水ではないため強い雨の日は浸みる。</div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <img src="mw880g.jpg" alt="MW880G GORE-TEX">
+          <div>
+            <span class="badge badge-rain">全天候・防水</span>
+            <div class="card-title">MW880G GORE-TEX</div>
+            <div class="price">12,320円</div>
+          </div>
+        </div>
+        <div class="card-row"><span class="card-label">サイズ・ジャンル</span><span class="warn">25.0cm / 4E（要確認）</span> ｜ 防水ウォーキング</div>
+        <div class="card-row"><span class="card-label">強み</span>GORE-TEX搭載で雨に強い。通常1.5〜1.9万円台が多く割安。</div>
+        <div class="card-row"><span class="card-label">注意点</span>25.0cmでワンサイズ小さい。防水膜の分、甲まわりがややタイト。</div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <img src="nitrel-v6.jpg" alt="DynaSoft Nitrel v6">
+          <div>
+            <span class="badge badge-active">悪路・軽運動</span>
+            <div class="card-title">DynaSoft Nitrel v6</div>
+            <div class="price">10,294円</div>
+          </div>
+        </div>
+        <div class="card-row"><span class="card-label">サイズ・ジャンル</span>25.5cm / 4E ｜ トレイルランニング系</div>
+        <div class="card-row"><span class="card-label">強み</span>凹凸の強い靴底で砂利道や濡れた路面でも滑りにくく軽快。</div>
+        <div class="card-row"><span class="card-label">注意点</span>見た目がランニングシューズ寄り。防水ではない。</div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <img src="880v7.jpg" alt="880 v7">
+          <div>
+            <span class="badge badge-new">最新（割高）</span>
+            <div class="card-title">Walking Fresh Foam 880 v7</div>
+            <div class="price">17,433円</div>
+          </div>
+        </div>
+        <div class="card-row"><span class="card-label">サイズ・ジャンル</span>25.5cm / 4E ｜ ウォーキング（v6後継）</div>
+        <div class="card-row"><span class="card-label">強み</span>v6より新しい設計でフィット感やクッションを改良した現行モデル。</div>
+        <div class="card-row"><span class="card-label">注意点</span>定価（約1.4万円）より割高で、v6の約2倍近い価格。</div>
+      </div>
+    </div>
+
+    <div class="note">
+      <strong>選び方の結論：</strong>普段25.5cmを履いているなら、価格・サイズ・使い勝手のバランスが最も良い <strong>MW880 v6（9,248円）</strong> が第一候補です。
+    </div>
+  </div>
+</body>
+</html>
