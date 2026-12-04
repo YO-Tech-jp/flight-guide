@@ -9,6 +9,7 @@
   --white: #ffffff;
   --border: #dde3ea;
   --shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  --price: #b12704;
 }
 
 * {
@@ -312,6 +313,121 @@ footer {
   margin-top: 60px;
   font-size: 0.85rem;
   color: var(--text-muted);
+}
+
+/* =========================================
+   商品比較・店舗メモページ用スタイル
+========================================= */
+.comp-price {
+  font-weight: bold;
+  color: var(--price);
+  font-size: 1.15rem;
+}
+
+.comp-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  font-size: 0.78rem;
+  font-weight: bold;
+  border-radius: 4px;
+  margin-bottom: 4px;
+}
+.comp-badge-best { background-color: #e6f4ea; color: #137333; }
+.comp-badge-store { background-color: var(--primary-light); color: var(--primary); }
+.comp-badge-old { background-color: #eef1f5; color: var(--text-muted); }
+
+/* PC用比較テーブル */
+.comp-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 0;
+}
+.comp-table th, .comp-table td {
+  border-bottom: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  padding: 14px 16px;
+  vertical-align: top;
+  white-space: normal;
+}
+.comp-table th:last-child, .comp-table td:last-child {
+  border-right: none;
+}
+.comp-table thead th {
+  text-align: center;
+  width: 28%;
+}
+.comp-table thead th:first-child {
+  width: 16%;
+}
+.comp-item-img-wrap {
+  text-align: center;
+  background-color: var(--white);
+}
+.comp-item-img {
+  width: 140px;
+  height: 140px;
+  max-width: 140px;
+  max-height: 140px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+/* スマホ用カード表示 */
+.comp-sp-cards {
+  display: none;
+}
+.comp-card {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow);
+  border-top: 4px solid var(--primary);
+}
+.comp-card-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+}
+.comp-card-header img {
+  width: 85px;
+  height: 85px;
+  max-width: 85px;
+  max-height: 85px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.comp-card-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--text);
+  margin: 2px 0 4px;
+}
+.comp-card-row {
+  margin-bottom: 10px;
+  font-size: 0.92rem;
+}
+.comp-card-label {
+  font-weight: bold;
+  color: var(--primary);
+  display: block;
+  font-size: 0.8rem;
+}
+
+.comp-btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+@media (max-width: 768px) {
+  .comp-pc-wrap { display: none; }
+  .comp-sp-cards { display: block; }
 }
 
 @media (max-width: 600px) {
